@@ -1,4 +1,6 @@
-# Coach K v2
+# Coach K 
+
+GitHub : djrk935
 
 Science-grounded AI strength coach. RAG over a private library of fitness
 textbooks (table-aware), evolving athlete state, periodized programs with real
