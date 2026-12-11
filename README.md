@@ -6,6 +6,10 @@ Science-grounded AI strength coach. RAG over a private library of fitness
 textbooks (table-aware), evolving athlete state, periodized programs with real
 citations, branded PDF artifacts.
 
+## Screenshots
+
+<img src="docs/screenshots/home.png" alt="Coach K landing page on desktop" width="640" />&nbsp;<img src="docs/screenshots/home-mobile.png" alt="Coach K landing page on mobile" width="180" />
+
 ## Stack
 
 FastAPI · PostgreSQL + pgvector · LangGraph (agent loop, Postgres-checkpointed) ·
